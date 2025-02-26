@@ -33,3 +33,21 @@ ST SOURCE,DEST
 `Arithmetic operators`  
 All arithmetic operators have a precision qualifier, this controlls the precision of the calculations.  
 Implicit conversion shall be avoided.  
+  
+`Builtin`  
+  
+Data structures that provide the organism data.  
+`BODY`  
+MASS - float  
+DRAG - float  
+MAX_SPEED - float  
+TRANSLATION - vec4  
+ROTATION - vec4 [quaternion]  
+SCALE - vec4  
+MOVEMENT - vec4  
+KA_INDEX - int  
+  
+`KINETIC ACCELERATOR`  
+FORCE - vec4 [direction + power]  
+THROTTLE - float [0 - 1.0]  
+  
