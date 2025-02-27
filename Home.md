@@ -18,7 +18,13 @@ All opcodes are same size, probably 32 bits, this is to simplify branches and ju
   
 
 `Registers`  
-By default registers are VEC4, 16 registers each for INT32, INT16, FLOAT16, FLOAT32
+By default registers are VEC4, 16 registers each for INT32, INT16, FLOAT16, FLOAT32  
+F16_0 - F16_15 - float16  
+F32_0 - F32_15 - float32  
+I16_0 - I16_15 - int16  
+I32_0 - I32_15 - int32  
+I8_0 - I8_15 - int8  
+  
 
 
 `Load & Store operators`  
@@ -27,8 +33,8 @@ These operators load or store values in or from builtin behavior structs.
 LD DEST,SOURCE  
 ST SOURCE,DEST  
   
-`LD R16_0, POS`  - loads the object position into VEC4 float16
-`ST R16_0, POS`  - stores the VEC4 float16 object position
+`LD F16_0, POS`  - loads the object position into VEC4 float16
+`ST F16_0, POS`  - stores the VEC4 float16 object position
 
 `Arithmetic operators`  
 All arithmetic operators have a precision qualifier, this controlls the precision of the calculations.  
@@ -40,14 +46,15 @@ Data structures that provide the organism data.
 `BODY`  
 MASS - float  
 DRAG - float  
+MOVEMENT - vec4  
+FORCE - vec4  
 MAX_SPEED - float  
 TRANSLATION - vec4  
 ROTATION - vec4 [quaternion]  
 SCALE - vec4  
-MOVEMENT - vec4  
-KA_INDEX - int  
-  
-`KINETIC ACCELERATOR`  
-FORCE - vec4 [direction + power]  
-THROTTLE - float [0 - 1.0]  
-  
+F16_USERDATA  
+F32_USERDATA  
+I16_USERDATA  
+I32_USERDATA  
+I8_USERDATA  
+
